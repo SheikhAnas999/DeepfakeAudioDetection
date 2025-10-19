@@ -12,25 +12,27 @@ It provides both command-line and graphical (Gradio) interfaces for testing and 
 
 ## 📁 Project Structure
 
+```plaintext
 AUDIO_DETECTION/
 │
-├── data/ # Dataset and related files
+├── data/                         
+│   └── # Dataset and related files
+│
 ├── models/
-│ ├── vggish_code/ # VGGish model code and checkpoints
-│ ├── labels.npy # Label mappings
-│ ├── vggish_feat.npy # Extracted VGGish features
-│ └── vggish.ckpt # Pretrained VGGish checkpoint
+│   ├── vggish_code/              # VGGish model code and checkpoints
+│   ├── labels.npy                # Label mappings
+│   ├── vggish_feat.npy           # Extracted VGGish features
+│   └── vggish.ckpt               # Pretrained VGGish checkpoint
 │
-├── portable_deployment/ # Scripts for deployment
-├── results/ # Evaluation outputs (confusion matrices, ROC, etc.)
-├── saved_models/ # Trained model weights
+├── portable_deployment/          # Scripts for deployment
+├── results/                      # Evaluation outputs (confusion matrices, ROC, etc.)
+├── saved_models/                 # Trained model weights
 │
-├── main_notebook.ipynb # Research and experimentation notebook
-├── portable_gradio.py # Gradio web app entry point
-├── file.txt # Supporting metadata
+├── main_notebook.ipynb           # Research and experimentation notebook
+├── portable_gradio.py            # Gradio web app entry point
+└── file.txt                      # Supporting metadata
 
-
----
+```
 
 ## 🧠 Methodology
 
